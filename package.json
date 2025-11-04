@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "start": "node sensorSimulador.js",
+    "dev": "nodemon sensorSimulador.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.1",
+    "mqtt": "^5.14.1",
+    "nodemailer": "^7.0.10"
+  }
+}
